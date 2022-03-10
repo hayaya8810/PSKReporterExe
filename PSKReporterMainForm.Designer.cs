@@ -41,9 +41,9 @@ namespace PSKReporterEXE
             | System.Windows.Forms.AnchorStyles.Right)));
             this.WebViewPSKReporter.CreationProperties = null;
             this.WebViewPSKReporter.DefaultBackgroundColor = System.Drawing.Color.White;
-            this.WebViewPSKReporter.Location = new System.Drawing.Point(12, 12);
+            this.WebViewPSKReporter.Location = new System.Drawing.Point(3, 3);
             this.WebViewPSKReporter.Name = "WebViewPSKReporter";
-            this.WebViewPSKReporter.Size = new System.Drawing.Size(880, 613);
+            this.WebViewPSKReporter.Size = new System.Drawing.Size(897, 631);
             this.WebViewPSKReporter.TabIndex = 0;
             this.WebViewPSKReporter.ZoomFactor = 1D;
             // 
@@ -56,6 +56,8 @@ namespace PSKReporterEXE
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "PSKReporterMainForm";
             this.Text = "PSKReporterEXE";
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.PSKReporterMainForm_FormClosing);
+            this.Load += new System.EventHandler(this.PSKReporterMainForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.WebViewPSKReporter)).EndInit();
             this.ResumeLayout(false);
 
