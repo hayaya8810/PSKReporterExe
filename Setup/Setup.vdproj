@@ -16,31 +16,37 @@
         "Entry"
         {
         "MsmKey" = "8:_26615648F3C428F35DF7552BFF8042C4"
-        "OwnerKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "OwnerKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "MsmKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_5B4C584A3F324709A856A72408BF07B2"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_84FE38AA4275916F00A14FAFFEB977C6"
-        "OwnerKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "OwnerKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_C8D6DBDD6468A8D3F970B04D75134349"
-        "OwnerKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "OwnerKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_F93CC4A26859FC60A15402DDF4A3880B"
-        "OwnerKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "OwnerKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -64,7 +70,7 @@
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+        "OwnerKey" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -103,6 +109,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
         "Release"
         {
@@ -119,6 +133,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
+            }
         }
     }
     "Deployable"
@@ -177,6 +207,26 @@
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
             "IsDependency" = "11:TRUE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_5B4C584A3F324709A856A72408BF07B2"
+            {
+            "SourcePath" = "8:..\\app_icon.ico"
+            "TargetName" = "8:app_icon.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_06287DC1823A46299A77B997058FE139"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
             "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_84FE38AA4275916F00A14FAFFEB977C6"
@@ -280,9 +330,9 @@
         {
             "{3C67513D-01DD-4637-8A68-80971EB9504F}:_06287DC1823A46299A77B997058FE139"
             {
-            "DefaultLocation" = "8:[ProgramFiles64Folder][Manufacturer]\\[ProductName]"
+            "DefaultLocation" = "8:C:\\[Manufacturer]\\[ProductName]"
             "Name" = "8:#1925"
-            "AlwaysCreate" = "11:FALSE"
+            "AlwaysCreate" = "11:TRUE"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Property" = "8:TARGETDIR"
@@ -340,7 +390,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:PSKReporterEXE"
         "ProductCode" = "8:{CC7EAB82-2CA7-493F-AB7B-76B9E451694B}"
-        "PackageCode" = "8:{C60597BB-974B-4110-B4F4-C1A26733252B}"
+        "PackageCode" = "8:{A306D179-59B4-4DAB-B0ED-B3E3B3C9E1BE}"
         "UpgradeCode" = "8:{2B94533B-990C-4D89-AEC6-64CD87521C1C}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
@@ -460,32 +510,46 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_5E70CEC80533476C9AD1C69377E562EE"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_7E05BC45F5044649A67BD8F77AB18B48"
             {
             "Name" = "8:PSKReporterEXE"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
-            "IconIndex" = "3:32512"
+            "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_60AE297588DD4A19A8BA65206E0BA15C"
+            "Target" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
             "Folder" = "8:_60AE297588DD4A19A8BA65206E0BA15C"
-            "WorkingFolder" = "8:_60AE297588DD4A19A8BA65206E0BA15C"
-            "Icon" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+            "WorkingFolder" = "8:_06287DC1823A46299A77B997058FE139"
+            "Icon" = "8:_5B4C584A3F324709A856A72408BF07B2"
             "Feature" = "8:"
             }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_917A9FA8B3294E83959A890D12493FFB"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_C3C6B4998DDF4D1A856B9A942B8D383D"
             {
             "Name" = "8:PSKReporterEXE"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
-            "IconIndex" = "3:32512"
+            "IconIndex" = "3:0"
+            "Transitive" = "11:FALSE"
+            "Target" = "8:_2FE10605EE7047E3AE77B8FB7986313E"
+            "Folder" = "8:_16680DE656E64A18ACDBAB6A3885AD7C"
+            "WorkingFolder" = "8:_06287DC1823A46299A77B997058FE139"
+            "Icon" = "8:_5B4C584A3F324709A856A72408BF07B2"
+            "Feature" = "8:"
+            }
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_EABE7ACFCACB4748831BABEEE03BCD93"
+            {
+            "Name" = "8:Shortcut to PSKReporterEXE"
+            "Arguments" = "8:"
+            "Description" = "8:"
+            "ShowCmd" = "3:1"
+            "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
             "Target" = "8:_16680DE656E64A18ACDBAB6A3885AD7C"
-            "Folder" = "8:_16680DE656E64A18ACDBAB6A3885AD7C"
+            "Folder" = "8:_2CF3B701128B48FC99B13ABD95C468E8"
             "WorkingFolder" = "8:_2CF3B701128B48FC99B13ABD95C468E8"
-            "Icon" = "8:_6B3083633B0E47D69CFF9297BED689FA"
+            "Icon" = "8:"
             "Feature" = "8:"
             }
         }
@@ -887,7 +951,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_6B3083633B0E47D69CFF9297BED689FA"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_2FE10605EE7047E3AE77B8FB7986313E"
             {
             "SourcePath" = "8:..\\obj\\Release\\PSKReporterEXE.exe"
             "TargetName" = "8:"
@@ -907,8 +971,36 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:Release|Any CPU"
+            "OutputConfiguration" = "8:"
             "OutputGroupCanonicalName" = "8:Built"
+            "OutputProjectGuid" = "8:{0DFDAA44-B077-41DD-B34D-5A996A69DD20}"
+            "ShowKeyOutput" = "11:TRUE"
+                "ExcludeFilters"
+                {
+                }
+            }
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_3A45B3FCB2354C4889DB1D0F9D0F53D1"
+            {
+            "SourcePath" = "8:"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_06287DC1823A46299A77B997058FE139"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            "ProjectOutputGroupRegister" = "3:1"
+            "OutputConfiguration" = "8:"
+            "OutputGroupCanonicalName" = "8:ContentFiles"
             "OutputProjectGuid" = "8:{0DFDAA44-B077-41DD-B34D-5A996A69DD20}"
             "ShowKeyOutput" = "11:TRUE"
                 "ExcludeFilters"
